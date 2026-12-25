@@ -1,0 +1,119 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav{
+    background-color: rgb(231, 223, 223);
+    padding: 10px;
+}
+.nav-con{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 20px;
+    align-items: center;
+}
+.menu{
+    display: flex;
+}
+.menu li{
+    list-style: none;
+    margin: 10px;
+}
+.menu li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+}
+.menu li a:hover{
+    color: azure;
+}
+.blog{
+    background-image: url('photo/b12.webp');
+    /*border: 1px solid red;*/
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.blog-con{
+   /* border: 1px solid gold;*/
+    text-align: center;
+}
+.blog-con button{
+    background-color: rgb(228, 13, 13);
+    color: aliceblue;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: lrem;
+}
+.blog-con h1{
+    margin: 10px 0px;
+    color: aliceblue;
+    font-weight: bold;
+    font-size: 4rem;
+}
+.blog-con h2{
+    margin: 10px 0px;
+    color: aliceblue;
+    font-weight: bold;
+    font-size: 2rem;
+}
+main{
+   /* border: 1px solid rgb(18, 218, 134);*/
+    margin-top: 30px;
+}
+.main-con{
+    margin: 0 auto;
+    /*border: 1px solid gold;*/
+    width: 90%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+}
+.main-con2{
+    width: 90%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+.food-con{
+    border: 1px solid black;
+}
+.food-con img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+    bottom: 1px solid ;
+}
+.main-con1{
+    margin: 0 auto;
+    /*border: 1px solid gold;*/
+    width: 90%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 15px;
+    margin-top: 30px;
+}
+.dede2{
+    width: 90%;;
+    margin: 15px auto;
+}
+.sese1{
+
+}
+footer{
+    text-align: center;
+background-color: rgb(212, 212, 212);
+    color: rgb(0, 0, 0);
+    margin-top: 20px;
+    padding: 20px 0px;
+}
